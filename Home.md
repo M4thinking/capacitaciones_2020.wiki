@@ -15,9 +15,10 @@ Para enfrentar el desafío, primeramente observé la capacitación en dos ocacio
 Luego planifiqué la construcción del mapa mediante un esquema gráfico como se muestra a continuación (basandome en el esquema de la capacitación):
 
 <p align="center">
+  <b>Figura 1: Modelo 2D de Duckietown</b><br>
   <a href="https://imgur.com/cYeA7ci"><img src="https://i.imgur.com/cYeA7cil.png" title="source: imgur.com" />
 </p>
-
+-> Figura 1:Modelo 2D de Duckitown <-
 A continuación, me guié de otros mapas en la carpeta _maps_ y utilicé **thingiverse** para conseguir todos los **.stl** para el mapa y luego los pasé a **.obj** a través de **meshmixer**. Finalmente, ubiqué todos los patos y objetos de adorno (además de las señaléticas).
 
 En general la capacitación fue de mucha ayuda, me entregó todas las herramientas para realizar el mapa, entre ellas, **thingiverse** y **meshmixer**, sin dejar de lado el contenido práctico como la expliación de las configuraciones dentro de los mapas, los objetos y las texturas. Ahora bien, a pesar de tener todas las herramientas, no fue tan fácil al comienzo. Conseguir convertir los **.stl** a **.obj** dentro de la carpeta ''meshes'' fue probablemente lo más dificíl; y lo segundo más difícil, fue orientar bien los objetos dentro del mapa.
