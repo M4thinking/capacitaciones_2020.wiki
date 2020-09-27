@@ -1,4 +1,4 @@
-# Bitácora 2: Moviendo el Duckiebot
+# Moviendo el Duckiebot
 #### Sebastián Guzmán 20.636.416-5
 
 * Mencionar las actividades realizadas respecto al curso y el​ desafío semanal
