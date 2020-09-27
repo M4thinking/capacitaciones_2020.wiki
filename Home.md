@@ -1,4 +1,4 @@
-# Bitácora 1
+# Bitácora 1: Creando mi primer mapa
 #### Sebastián Guzmán 20.636.416-5
 
 
