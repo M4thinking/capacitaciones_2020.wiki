@@ -25,6 +25,7 @@ Regulé mejor los filtros, erode y dilate, el rango de color y el área minima d
 
 Como aprendizaje propio, me llevo el como utilizar herramientas básicas de OpenCV y como funcionan los códigos de colores RGB y HSV, así tambien como implmentar la ejecución rápida de los programas en el promt de anaconda, por toda la practica que adquirí todas las veces que se crasheo el programa mientras lo configuraba.
 
+**Comentario** Para correr _det_pato.py_ utilicé mi propio mapa _mapato.yaml_ por lo que debe cambiarle tal aspecto al código o descargar el mapa en cap1.
 
 Como reflexión personal:
 #### ¡Echando a perder se aprende!
