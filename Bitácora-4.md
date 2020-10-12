@@ -5,9 +5,15 @@ Durante la capacitación 4 sobre "Visión 3D - Para interactuar con el mundo" re
 Para enfrentar el desafió semanal de estimar la distancia de objetos vistos en imagenes. Prodecí a ver la capacitación, luego hice mis dudas al final de la clase, bajé *cap4* del repositorio de _Duckietown-Chile_, apliqué los comandos recomendados en el **README.md** e introdujé el detector de patos **det_pato.py** al código de la parada de emergencia **emergency_stop.py**. Probé las fórmulas para la distancia focal que derivan del Teorema de Thales y ajusté el valor de **f*dr=C**, para detener al duckiebot justo antes de chocar con los patos para lo cual fuí ajustando el valor de C. A continuación se muestran los resultados más importantes:
 
 <p align="center">
-  <b>Figura 1: Entorno de trabajo___________________Figura 2: Entorno de detección_______________Figura 3: Parada de emergencia por proximidad</b><br>
+  <b>Figura 1: Entorno de trabajo</b><br>
   <a href="https://imgur.com/G4BNDWT"><img src="https://i.imgur.com/G4BNDWTm.png" title="source: imgur.com" /></a>
+</p>
+<p align="center">
+<b>Figura 2: Entorno de detección</b><br>
   <a href="https://imgur.com/JmpuotR"><img src="https://i.imgur.com/JmpuotRm.png" title="source: imgur.com" /></a>
+</p>
+<p align="center">
+<b>Figura 3: Parada de emergencia por proximidad</b><br>
   <a href="https://imgur.com/CmH7zuQ"><img src="https://i.imgur.com/CmH7zuQm.png" title="source: imgur.com" /></a>
 </p>
 
